@@ -1,2 +1,8 @@
 src/*
 test/*
+
+.babelrc
+.eslintrc.json
+.github/*
+.travis.yml
+SECURITY.md
